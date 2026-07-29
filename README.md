@@ -14,14 +14,13 @@
 
 <br/>
 
-<!-- ============ BENTO GRID (fake via nested table — renders on GitHub, no CSS needed) ============ -->
 <table width="100%">
 <tr>
 <td width="60%" valign="top">
 
 ### `~/about-me`
 
-```py
+​```py
 class Hosam:
     def __init__(self):
         self.role      = "Jr. Penetration Tester"
@@ -33,7 +32,7 @@ class Hosam:
 
     def contact(self):
         return "see below ↓"
-```
+​```
 
 </td>
 <td width="40%" valign="top">
@@ -48,7 +47,6 @@ class Hosam:
 
 <br/>
 
-<!-- ============ TECH STACK — icon strip, no tables, scrolls clean ============ -->
 ### `~/stack --arsenal`
 
 <p>
@@ -64,19 +62,17 @@ class Hosam:
 
 <br/>
 
-<!-- ============ EXPERIENCE — timeline via markdown, not a boring table ============ -->
 ### `~/experience --timeline`
 
-```
+​```
 2025 Aug ─ Sep   Raiffeisen Bank International AG, Vienna   [Data Warehouse Platform — Student Job]
 2025 May ─ Jun   Prodigy InfoTech (remote)                  [Cyber Security Intern]
 2024 Apr ─ Sep   IEEE Cairo University Student Branch       [Cybersecurity Workshop Apprenticeship]
 2024 Jan ─ Feb   InterContinental Hotels & Resorts, Egypt   [IT Support Specialist Intern]
-```
+​```
 
 <br/>
 
-<!-- ============ PROJECTS — bento cards ============ -->
 ### `~/projects --featured`
 
 <table width="100%">
@@ -116,26 +112,22 @@ class Hosam:
 
 <br/>
 
-<!-- ============ GITHUB TROPHIES — most profiles skip this, adds a distinct visual row ============ -->
 ### `~/achievements`
 
 <img src="https://github-profile-trophy.vercel.app/?username=HosamDyab&theme=dracula&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
 
 <br/><br/>
 
-<!-- ============ ACTIVITY GRAPH ============ -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=HosamDyab&bg_color=0D1117&color=39FF14&line=39FF14&point=ffffff&area=true&area_color=39FF14&hide_border=true" width="100%" />
 
 <br/>
 
-<!-- ============ SNAKE ============ -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/HosamDyab/HosamDyab/output/github-snake-dark.svg" width="100%" />
 </div>
 
 <br/>
 
-<!-- ============ CONNECT ============ -->
 ### `~/connect --socials`
 
 <p>
@@ -147,31 +139,3 @@ class Hosam:
 <div align="center">
 <sub>root@hosam:~# _</sub>
 </div>
-
----
-
-## Setup notes
-
-**1. Snake animation** — `.github/workflows/snake.yml` in `HosamDyab/HosamDyab`:
-
-```yaml
-name: snake
-on:
-  schedule: [{cron: "0 */6 * * *"}]
-  workflow_dispatch:
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: HosamDyab
-          outputs: dist/github-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3
-        with: {target_branch: output, build_dir: dist}
-        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
-```
-
-**2. Trophy row** — no setup needed, it's a live-rendered image (`github-profile-trophy.vercel.app`), updates automatically as you earn GitHub achievements.
-
-**3. Before publishing** — replace `REPLACE_WITH_YOUR_EMAIL`, confirm the four project links resolve, make the profile repo public, enable Actions.
