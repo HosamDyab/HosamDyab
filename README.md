@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://hosamdyab.github.io/assets/images/profile.jpg" width="190" alt="Hosam Dyab">
+<img src="assets/hosam-dyab.jpg" width="190" alt="Hosam Dyab">
 
 # Hosam Dyab
 
