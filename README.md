@@ -17,9 +17,9 @@
 
 ## Do not believe me. Try it.
 
-<a href="https://hosamdyab.github.io/#try"><img src="assets/try.webp" width="100%" alt="Six examples: a parcel message, a phishing link, an encoded text, a prompt injection, a weak token and a leaked password, each recognised and explained"></a>
+<a href="https://hosamdyab.github.io/lab/"><img src="assets/try.webp" width="100%" alt="Six examples: a parcel message, a phishing link, an encoded text, a prompt injection, a weak token and a leaked password, each recognised and explained"></a>
 
-**[Paste anything suspicious](https://hosamdyab.github.io/#try)**: a link, a message, a token, a strange text. The page finds out what it is and runs the right one of six tools on it, inside your browser.
+**[Paste anything suspicious](https://hosamdyab.github.io/lab/)**: a link, a message, a token, a strange text. The page finds out what it is and runs the right one of six tools on it, inside your browser.
 
 ## ClassTrack, my graduation project
 
