@@ -27,7 +27,7 @@ I live in Vienna and work on the line between security and artificial intelligen
 | Project | What it does | Measured result |
 |---|---|---|
 | [**phishing-url-detector**](https://github.com/HosamDyab/phishing-url-detector) | Scores URLs without visiting them and explains the verdict | ROC AUC 0.905 |
-| [**network-intrusion-ml**](https://github.com/HosamDyab/network-intrusion-ml) | Classifier for known attacks, anomaly detection for new ones | Finds 67% of attack types it never saw |
+| [**network-intrusion-ml**](https://github.com/HosamDyab/network-intrusion-ml) | Classifier for known attacks, anomaly detection for new ones | Catches 67% of attacks of types it never saw |
 | [**prompt-injection-guard**](https://github.com/HosamDyab/prompt-injection-guard) | Protects LLM applications from injection and data leaks | Handles 5 kinds of obfuscation |
 | [**sms-spam-from-scratch**](https://github.com/HosamDyab/sms-spam-from-scratch) | Spam and smishing filter without ML libraries | F1 95.4% |
 
@@ -61,7 +61,7 @@ flowchart LR
     Build --> Test --> Detect --> Respond
 ```
 
-Every project has tests that run in CI, and a section on what it cannot do.
+Every tool has automated tests that run in CI, and its README states the limits.
 
 ## Graduation project: ClassTrack
 
