@@ -2,10 +2,10 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hosamdyab.github.io-1f66f0?style=for-the-badge)](https://hosamdyab.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hosamdyab.github.io-2f5edb?style=for-the-badge)](https://hosamdyab.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hosamdyab-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hosamdyab)
 [![YouTube](https://img.shields.io/badge/YouTube-Hosam_Dyab_%7C_Cybersecurity-CC0000?style=for-the-badge)](https://www.youtube.com/@hosam-dyab.cybersecurity)
-[![Email](https://img.shields.io/badge/Email-dyabhosamm%40gmail.com-0c2860?style=for-the-badge)](mailto:dyabhosamm@gmail.com)
+[![Email](https://img.shields.io/badge/Email-dyabhosamm%40gmail.com-b45309?style=for-the-badge)](mailto:dyabhosamm@gmail.com)
 
 <img src="https://hosamdyab.github.io/assets/images/me/portrait.webp" height="230" alt="Hosam Dyab"> <img src="https://hosamdyab.github.io/assets/images/me/faculty.webp" height="230" alt="Hosam Dyab at the Faculty of Computers and Artificial Intelligence"> <img src="https://hosamdyab.github.io/assets/images/me/defense-team.webp" height="230" alt="The ClassTrack team on defense day">
 
