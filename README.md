@@ -8,6 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hosamdyab.github.io-0a0e27?style=for-the-badge)](https://hosamdyab.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hosamdyab-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hosamdyab)
+[![YouTube](https://img.shields.io/badge/YouTube-Cybersecurity-CC0000?style=for-the-badge)](https://www.youtube.com/@hosam-dyab.cybersecurity)
 [![Email](https://img.shields.io/badge/Email-dyabhosamm%40gmail.com-b45309?style=for-the-badge)](mailto:dyabhosamm@gmail.com)
 [![CV](https://img.shields.io/badge/CV-English-15803d?style=for-the-badge)](https://hosamdyab.github.io/assets/files/hosam-dyab-cv.pdf)
 [![Lebenslauf](https://img.shields.io/badge/Lebenslauf-Deutsch-b91c1c?style=for-the-badge)](https://hosamdyab.github.io/assets/files/hosam-dyab-lebenslauf.pdf)
