@@ -1,4 +1,4 @@
-<a href="https://hosamdyab.github.io"><img src="assets/header.svg" width="100%" alt="Hosam Dyab, cybersecurity and AI, Vienna"></a>
+<a href="https://hosamdyab.github.io"><img src="assets/banner.svg" width="100%" alt="Hosam Dyab, cybersecurity and AI, Vienna"></a>
 
 <div align="center">
 
@@ -7,7 +7,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-Hosam_Dyab_%7C_Cybersecurity-CC0000?style=for-the-badge)](https://www.youtube.com/@hosam-dyab.cybersecurity)
 [![Email](https://img.shields.io/badge/Email-dyabhosamm%40gmail.com-b45309?style=for-the-badge)](mailto:dyabhosamm@gmail.com)
 
-<img src="https://hosamdyab.github.io/assets/images/me/portrait.webp" height="230" alt="Hosam Dyab"> <img src="https://hosamdyab.github.io/assets/images/me/faculty.webp" height="230" alt="Hosam Dyab at the Faculty of Computers and Artificial Intelligence"> <img src="https://hosamdyab.github.io/assets/images/me/defense-team.webp" height="230" alt="The ClassTrack team on defense day">
+<img src="https://hosamdyab.github.io/assets/images/me/portrait.webp" height="180" alt="Hosam Dyab"> <img src="https://hosamdyab.github.io/assets/images/me/faculty.webp" height="180" alt="Hosam Dyab at the Faculty of Computers and Artificial Intelligence"> <img src="https://hosamdyab.github.io/assets/images/me/defense-team.webp" height="180" alt="The ClassTrack team on defense day">
 
 **Open to work in Vienna and remote.** My story, certificates and CV are on [my portfolio](https://hosamdyab.github.io).
 
