@@ -7,11 +7,11 @@
 [![YouTube](https://img.shields.io/badge/YouTube-Hosam_Dyab_%7C_Cybersecurity-CC0000?style=for-the-badge)](https://www.youtube.com/@hosam-dyab.cybersecurity)
 [![Email](https://img.shields.io/badge/Email-dyabhosamm%40gmail.com-b45309?style=for-the-badge)](mailto:dyabhosamm@gmail.com)
 
-<img src="https://hosamdyab.github.io/assets/images/profile.jpg" height="250" alt="Hosam Dyab"> <img src="https://hosamdyab.github.io/assets/images/me/faculty.webp" height="250" alt="Hosam Dyab at the Faculty of Computers and Artificial Intelligence">
-
-<img src="https://hosamdyab.github.io/assets/images/me/defense-supervisor.webp" height="205" alt="Hosam Dyab with his supervisor, Prof. Dr. Hanafy Mahmoud Ismail"> <img src="https://hosamdyab.github.io/assets/images/me/defense-team.webp" height="205" alt="The ClassTrack team on defense day">
+<a href="https://hosamdyab.github.io"><img src="assets/life.webp" width="100%" alt="Six moments: defense day, an award, the university, the IT department of a hotel and an AI event"></a>
 
 **Open to work in Vienna and remote.** My story, certificates and CV are on [my portfolio](https://hosamdyab.github.io).
+
+[AI security](#ai-security) · [CTF and forensics](#ctf-and-forensics) · [Pentest and AppSec](#penetration-testing-and-appsec) · [SOC and defense](#soc-and-defense) · [Software](#software)
 
 </div>
 
@@ -35,6 +35,23 @@ Attendance that is hard to cheat: a QR code that changes every 10 seconds, and a
 <td width="50%" valign="top"><a href="https://github.com/HosamDyab/sms-spam-from-scratch"><img src="https://raw.githubusercontent.com/HosamDyab/sms-spam-from-scratch/main/docs/banner.webp" alt="sms-spam-from-scratch"></a><br><b><a href="https://github.com/HosamDyab/sms-spam-from-scratch">sms-spam-from-scratch</a></b><br>Naive Bayes by hand, every verdict explained. F1 95.4%.</td>
 </tr>
 </table>
+
+## CTF and forensics
+
+<a href="https://github.com/HosamDyab/ctf-lab"><img src="https://raw.githubusercontent.com/HosamDyab/ctf-lab/main/docs/banner.webp" width="100%" alt="ctf-lab"></a>
+
+**[ctf-lab](https://github.com/HosamDyab/ctf-lab)** is my own capture the flag event: 12 challenges that I designed, from SQL injection and RSA to a processor that does not exist, each with hints, a [writeup](https://github.com/HosamDyab/ctf-lab/blob/main/writeups/README.md) and the fix.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/HosamDyab/magic-decoder"><img src="https://raw.githubusercontent.com/HosamDyab/magic-decoder/main/docs/banner.webp" alt="magic-decoder"></a><br><b><a href="https://github.com/HosamDyab/magic-decoder">magic-decoder</a></b><br>Unwraps strings that were encoded several times, without being told how.</td>
+<td width="50%" valign="top"><a href="https://github.com/HosamDyab/pcap-detective"><img src="https://raw.githubusercontent.com/HosamDyab/pcap-detective/main/docs/banner.webp" alt="pcap-detective"></a><br><b><a href="https://github.com/HosamDyab/pcap-detective">pcap-detective</a></b><br>Reads a network recording and names the attack, mapped to MITRE ATT&CK.</td>
+</tr>
+</table>
+
+> **Try one now.** This picture hides a message, one bit at a time. The first hint is in [ctf-lab](https://github.com/HosamDyab/ctf-lab#challenges).
+>
+> <img src="https://raw.githubusercontent.com/HosamDyab/ctf-lab/main/docs/sky.png" width="480" alt="A pixel skyline at night that hides a message">
 
 ## Penetration testing and AppSec
 
@@ -93,7 +110,10 @@ flowchart LR
     subgraph Detect
         H[log-sentinel] --> I[network-intrusion-ml] --> J[ioc-extractor]
     end
-    Build --> Test --> Protect --> Detect
+    subgraph Investigate
+        K[pcap-detective] --> L[magic-decoder]
+    end
+    Build --> Test --> Protect --> Detect --> Investigate
 ```
 
 How the tools fit together. The screenshots show real program output. The security tools have automated tests, and each README states the limits.
