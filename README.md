@@ -7,7 +7,7 @@
 [![YouTube](https://img.shields.io/badge/YouTube-Hosam_Dyab_%7C_Cybersecurity-CC0000?style=for-the-badge)](https://www.youtube.com/@hosam-dyab.cybersecurity)
 [![Email](https://img.shields.io/badge/Email-dyabhosamm%40gmail.com-b45309?style=for-the-badge)](mailto:dyabhosamm@gmail.com)
 
-<a href="https://hosamdyab.github.io"><img src="assets/life.webp" width="100%" alt="Six moments: defense day, an award, the university, the IT department of a hotel and an AI event"></a>
+<a href="https://hosamdyab.github.io"><img src="assets/life.webp" width="100%" alt="Hosam Dyab"></a>
 
 **Open to work in Vienna and remote.** My story, certificates and CV are on [my portfolio](https://hosamdyab.github.io).
 
@@ -49,9 +49,13 @@ Attendance that is hard to cheat: a QR code that changes every 10 seconds, and a
 </tr>
 </table>
 
-> **Try one now.** This picture hides a message, one bit at a time. The first hint is in [ctf-lab](https://github.com/HosamDyab/ctf-lab#challenges).
->
-> <img src="https://raw.githubusercontent.com/HosamDyab/ctf-lab/main/docs/sky.png" width="480" alt="A pixel skyline at night that hides a message">
+<div align="center">
+
+<a href="https://hosamdyab.github.io/play/"><img src="https://raw.githubusercontent.com/HosamDyab/ctf-lab/main/docs/sky.png" width="560" alt="A pixel skyline at night that hides a message"></a>
+
+**There is a message hidden in this picture. [Find it in your browser](https://hosamdyab.github.io/play/#quiet-pixels), no account needed.**
+
+</div>
 
 ## Penetration testing and AppSec
 
