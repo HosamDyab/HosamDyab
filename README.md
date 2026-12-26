@@ -11,9 +11,15 @@
 
 **Open to work in Vienna and remote.** My story, certificates and CV are on [my portfolio](https://hosamdyab.github.io).
 
-[AI security](#ai-security) · [CTF and forensics](#ctf-and-forensics) · [Pentest and AppSec](#penetration-testing-and-appsec) · [SOC and defense](#soc-and-defense) · [Software](#software)
+[Try it](#do-not-believe-me-try-it) · [AI security](#ai-security) · [CTF and forensics](#ctf-and-forensics) · [Pentest and AppSec](#penetration-testing-and-appsec) · [SOC and defense](#soc-and-defense) · [Software](#software)
 
 </div>
+
+## Do not believe me. Try it.
+
+<a href="https://hosamdyab.github.io/#try"><img src="assets/try.webp" width="100%" alt="Six examples: a parcel message, a phishing link, an encoded text, a prompt injection, a weak token and a leaked password, each recognised and explained"></a>
+
+**[Paste anything suspicious](https://hosamdyab.github.io/#try)**: a link, a message, a token, a strange text. The page finds out what it is and runs the right one of six tools on it, inside your browser.
 
 ## ClassTrack, my graduation project
 
